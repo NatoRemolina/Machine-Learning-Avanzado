@@ -9,8 +9,8 @@ Estudia las metodologías para desarrollar aplicaciones con machine learning e I
 
 ## Unidades
 0. Presentación del curso: [carpeta](00%20-%20Presentacion%20del%20Curso/README.md), con el demo de UNCode
-1. Metodologías de desarrollo de Machine Learning
-2. Estructura estandarizada, herramientas y utilidades (versionado)
+1. Metodologías de desarrollo de Machine Learning: [carpeta](01%20-%20Metodologias%20de%20Desarrollo%20de%20ML/README.md), con la Tarea 1 resuelta y documentada
+2. Estructura estandarizada, herramientas y utilidades: [carpeta](02%20-%20Estructura%20Herramientas%20y%20Versionado/README.md), con la plantilla y el enunciado de la Tarea 2
 3. Ciclo de vida de ciencia de datos
 4. Despliegue de modelos (incluye crear una aplicación web basada en un modelo)
 5. Evaluación e iteración de modelos (diseño experimental, monitoreo de drift)
@@ -18,6 +18,7 @@ Estudia las metodologías para desarrollar aplicaciones con machine learning e I
 
 ## Material pendiente de cargar
 - Diapositivas y apuntes de las unidades 0 a 5.
-- Plantillas y versiones resueltas de las tareas.
+- Nota de UNCode de la Tarea 1 y versión resuelta de la Tarea 2.
+- Plantillas y versiones resueltas de las tareas 3 a 5.
 - Instrucciones y rúbrica del proyecto aplicado.
 - Forma de evaluación y calendario de entregas.
