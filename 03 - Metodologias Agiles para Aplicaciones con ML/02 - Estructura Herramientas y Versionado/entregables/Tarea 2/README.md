@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Unidad** | Metodologías Ágiles · Unidad 2: Estructura estandarizada, herramientas y utilidades |
-| **Fecha límite** | Por confirmar |
+| **Fecha límite** | 26 de noviembre de 2026 |
 | **Calificación** | Automática en UNCode · [página de la tarea](https://uncode.unal.edu.co/course/MAPEDDACML-GroupMLDS-6-2026-2/2a1a8b37-5b6a-4891-88f4-fecd1a015e57) |
 | **Estado** | ✅ Entregada en UNCode · **100 %**, 6 de 6 pruebas en 100 |
 

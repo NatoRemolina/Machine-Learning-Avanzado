@@ -5,7 +5,7 @@
 | **Módulo** | Metodologías Ágiles, MLDS 6 · Unidad 1: Metodologías de desarrollo de Machine Learning |
 | **Notebook** | [M6U1_Tarea_1.ipynb](M6U1_Tarea_1.ipynb), plantilla original sin resolver |
 | **Calificación** | Automática en **UNCode** · [página de la tarea](https://uncode.unal.edu.co/course/MAPEDDACML-GroupMLDS-6-2026-2/06d6b8bc-6a2a-4a3f-a1b2-0b007ea22d58) |
-| **Fecha límite** | Por confirmar |
+| **Fecha límite** | 19 de noviembre de 2026 |
 | **Entorno de referencia** | Python 3.10.11 · scikit-learn 1.2.2 |
 | **Estructura** | 99 celdas, 34 de código y 65 de texto · 7 funciones calificadas · 7 pruebas y envío final |
 

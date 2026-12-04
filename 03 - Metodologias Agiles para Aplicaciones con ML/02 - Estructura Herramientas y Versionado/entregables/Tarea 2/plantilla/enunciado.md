@@ -5,7 +5,7 @@
 | **Módulo** | Metodologías Ágiles, MLDS 6 · Unidad 2: Estructura estandarizada, herramientas y utilidades |
 | **Notebook** | [M6U2_Tarea_2.ipynb](M6U2_Tarea_2.ipynb), plantilla original sin resolver |
 | **Calificación** | Automática en **UNCode** · [página de la tarea](https://uncode.unal.edu.co/course/MAPEDDACML-GroupMLDS-6-2026-2/2a1a8b37-5b6a-4891-88f4-fecd1a015e57) |
-| **Fecha límite** | Por confirmar |
+| **Fecha límite** | 26 de noviembre de 2026 |
 | **Entorno de referencia** | Google Colab · MLflow 3.6.0 · DVC y scikit-learn en su última versión |
 | **Estructura** | 105 celdas, 41 de código y 64 de texto · 4 celdas de comandos y 2 funciones calificadas · 6 pruebas y envío final |
 

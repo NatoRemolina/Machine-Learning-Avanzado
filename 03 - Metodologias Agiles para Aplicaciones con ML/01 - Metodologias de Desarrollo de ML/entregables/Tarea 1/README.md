@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Unidad** | Metodologías Ágiles · Unidad 1: Metodologías de desarrollo de Machine Learning |
-| **Fecha límite** | Por confirmar |
+| **Fecha límite** | 19 de noviembre de 2026 |
 | **Calificación** | Automática en UNCode · [página de la tarea](https://uncode.unal.edu.co/course/MAPEDDACML-GroupMLDS-6-2026-2/06d6b8bc-6a2a-4a3f-a1b2-0b007ea22d58) |
 | **Estado** | Resuelta y documentada · las 7 funciones reproducen las salidas esperadas · nota de UNCode por confirmar |
 
