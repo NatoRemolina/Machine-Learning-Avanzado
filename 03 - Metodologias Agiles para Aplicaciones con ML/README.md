@@ -12,14 +12,14 @@ Estudia las metodologías para desarrollar aplicaciones con machine learning e I
 1. Metodologías de desarrollo de Machine Learning: [carpeta](01%20-%20Metodologias%20de%20Desarrollo%20de%20ML/README.md), con la Tarea 1 resuelta y documentada
 2. Estructura estandarizada, herramientas y utilidades: [carpeta](02%20-%20Estructura%20Herramientas%20y%20Versionado/README.md), con la Tarea 2 resuelta y documentada, 100 % en UNCode
 3. Ciclo de vida de ciencia de datos: [carpeta](03%20-%20Ciclo%20de%20Vida%20de%20Ciencia%20de%20Datos/README.md), con la Tarea 3 resuelta y documentada, 100 % en UNCode
-4. Despliegue de modelos (incluye crear una aplicación web basada en un modelo)
+4. Despliegue de modelos: [carpeta](04%20-%20Despliegue%20de%20Modelos/README.md), con la Tarea 4 resuelta y documentada, 100 % en UNCode
 5. Evaluación e iteración de modelos (diseño experimental, monitoreo de drift)
-6. Proyecto aplicado: predicción de aceptación de depósitos a término en campañas de telemercadeo bancario. Se desarrolla en un repositorio aparte, `prediccion-depositos-bancarios`, con la plantilla TDSP del curso. Fase 1 entregada el 26 de noviembre de 2026 y Fase 2 preparada el 3 de diciembre
+6. Proyecto aplicado: predicción de aceptación de depósitos a término en campañas de telemercadeo bancario. Se desarrolla en un repositorio aparte, `prediccion-depositos-bancarios`, con la plantilla TDSP del curso. Fase 1 entregada el 26 de noviembre de 2026, Fase 2 el 3 de diciembre y Fase 3 preparada el 10 de diciembre
 
 ## Material pendiente de cargar
 - Diapositivas y apuntes de las unidades 0 a 5.
 - Nota de UNCode de la Tarea 1.
-- Plantillas y versiones resueltas de las tareas 4 y 5.
+- Plantilla y versión resuelta de la Tarea 5.
 - Instrucciones y rúbrica del proyecto aplicado.
 - Forma de evaluación.
 
