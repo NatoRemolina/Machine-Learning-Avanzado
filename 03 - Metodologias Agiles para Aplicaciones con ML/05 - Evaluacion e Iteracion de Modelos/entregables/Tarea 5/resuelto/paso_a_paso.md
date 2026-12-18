@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Módulo** | Metodologías Ágiles, MLDS 6 · Unidad 5: Evaluación e iteración de modelos |
-| **Archivos** | [enunciado](../plantilla/enunciado.md) · [notebook resuelto](M6U5_Tarea_5_Resuelto.ipynb) · [versión explicada celda por celda](M6U5_Tarea_5_Explicado.ipynb) · [balance](../balance.md) |
+| **Archivos** | [enunciado](../plantilla/enunciado.md) · [notebook resuelto](M6U5_Tarea_5_Resuelto.ipynb) · [versión explicada celda por celda](M6U5_Tarea_5_Explicado.ipynb) · [guía de estudio en PDF](Tarea5_Guia_de_estudio.pdf) · [balance](../balance.md) |
 | **Calificación** | Automática en **UNCode** · [página de la tarea](https://uncode.unal.edu.co/course/MAPEDDACML-GroupMLDS-6-2026-2/f13c54ae-bbea-44cc-9f85-b2be1482fb5d) |
 | **Resultado** | Sin confirmar; el notebook se guardó sin salidas |
 | **Entorno indicado** | Python 3.10.11 · Evidently 0.3.1 |

@@ -13,7 +13,7 @@ Identificación de los tres tipos de desplazamiento, de entradas, de la etiqueta
 | Parte | Archivos | Estado |
 |---|---|---|
 | **1 · Enunciado** | [enunciado.md](plantilla/enunciado.md) | Reconstruido a partir del notebook resuelto; la plantilla sin resolver no se archivó |
-| **2 · Resuelto** | [notebook resuelto](resuelto/M6U5_Tarea_5_Resuelto.ipynb) · [notebook explicado](resuelto/M6U5_Tarea_5_Explicado.ipynb) · [paso_a_paso.md](resuelto/paso_a_paso.md) | Completo. El notebook explicado trae, antes de cada celda de código, su objetivo y qué hace cada parte |
+| **2 · Resuelto** | [notebook resuelto](resuelto/M6U5_Tarea_5_Resuelto.ipynb) · [notebook explicado](resuelto/M6U5_Tarea_5_Explicado.ipynb) · [paso_a_paso.md](resuelto/paso_a_paso.md) · [guía de estudio en PDF](resuelto/Tarea5_Guia_de_estudio.pdf) | Completo. El notebook explicado trae, antes de cada celda de código, su objetivo y qué hace cada parte; la guía añade teoría, figuras con los datos de la tarea, el análisis del tercer caso y autoevaluación |
 | **3 · Balance** | [balance.md](balance.md) | Completo: 29 líneas escritas y las cuatro respuestas contrastadas con los datos |
 
 ## Los cuatro casos

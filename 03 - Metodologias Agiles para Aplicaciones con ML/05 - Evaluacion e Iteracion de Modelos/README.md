@@ -6,7 +6,7 @@ Cómo saber si un modelo en producción sigue sirviendo: diseño experimental, m
 
 | Recurso | Archivos | Estado |
 |---|---|---|
-| Tarea 5, identificación de desplazamientos con Evidently | [índice](entregables/Tarea%205/README.md) · [enunciado](entregables/Tarea%205/plantilla/enunciado.md) · [balance](entregables/Tarea%205/balance.md) · [paso a paso](entregables/Tarea%205/resuelto/paso_a_paso.md) · [notebook explicado](entregables/Tarea%205/resuelto/M6U5_Tarea_5_Explicado.ipynb) | Resuelta · calificación sin confirmar |
+| Tarea 5, identificación de desplazamientos con Evidently | [índice](entregables/Tarea%205/README.md) · [enunciado](entregables/Tarea%205/plantilla/enunciado.md) · [balance](entregables/Tarea%205/balance.md) · [paso a paso](entregables/Tarea%205/resuelto/paso_a_paso.md) · [notebook explicado](entregables/Tarea%205/resuelto/M6U5_Tarea_5_Explicado.ipynb) · [guía en PDF](entregables/Tarea%205/resuelto/Tarea5_Guia_de_estudio.pdf) | Resuelta · calificación sin confirmar |
 | Diapositivas y apuntes | `material/` | Por cargar |
 
 ## Lo esencial de la unidad
